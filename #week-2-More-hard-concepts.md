@@ -59,3 +59,7 @@ So, with this information then what we have to do?. How all off this parts start
 
 What I thinks so far is that we have to set step by step some services, and put all together, which at the beginning does not make sense, because we can set up one service with all included, but We will start to cook all together so it will start to make sense.
 
+But then rise a question what is Daemon ? 
+What is a Daemon?
+
+    Daemon: In Unix-like operating systems, a daemon is a background process that runs continuously, typically to handle system or service tasks. Daemons usually don't have a direct interaction with users but provide essential services (like web servers, database servers, etc.).
